@@ -1,0 +1,18 @@
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+.cxx/
+
+# Node
+backend/node_modules/
+backend/.env
+
+# Misc
+dist/
+.DS_Store
+*.keystore
+*.jks
